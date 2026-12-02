@@ -1,0 +1,2675 @@
+{
+ "_ayuda": "Para cambiar la carta edita solo este archivo. Precios con punto (13.95). Alérgenos posibles: gluten, crustaceos, huevo, pescado, cacahuetes, soja, leche, frutos_cascara, apio, mostaza, sesamo, sulfitos, altramuces, moluscos.",
+ "idiomas": [
+  "es",
+  "en",
+  "no",
+  "sv",
+  "de",
+  "fi",
+  "da"
+ ],
+ "categorias": [
+  {
+   "id": "entrantes",
+   "nombre": {
+    "es": "Entrantes Indios",
+    "en": "Indian Starters",
+    "no": "Indiske forretter",
+    "sv": "Indiska förrätter",
+    "de": "Indische Vorspeisen",
+    "fi": "Intialaiset alkupalat",
+    "da": "Indiske forretter"
+   }
+  },
+  {
+   "id": "tandoori",
+   "nombre": {
+    "es": "Especialidades Tandoori",
+    "en": "Tandoori Specialities",
+    "no": "Tandoori-spesialiteter",
+    "sv": "Tandoori-specialiteter",
+    "de": "Tandoori-Spezialitäten",
+    "fi": "Tandoori-erikoisuudet",
+    "da": "Tandoori-specialiteter"
+   }
+  },
+  {
+   "id": "thai",
+   "nombre": {
+    "es": "Entrantes Tailandeses y Continentales",
+    "en": "Thai & Continental Starters",
+    "no": "Thailandske og kontinentale forretter",
+    "sv": "Thailändska och kontinentala förrätter",
+    "de": "Thailändische und kontinentale Vorspeisen",
+    "fi": "Thaimaalaiset ja mannermaiset alkupalat",
+    "da": "Thailandske og kontinentale forretter"
+   }
+  },
+  {
+   "id": "curry",
+   "nombre": {
+    "es": "Platos Principales de la India",
+    "en": "Indian Main Dishes",
+    "no": "Indiske hovedretter",
+    "sv": "Indiska huvudrätter",
+    "de": "Indische Hauptgerichte",
+    "fi": "Intialaiset pääruoat",
+    "da": "Indiske hovedretter"
+   }
+  },
+  {
+   "id": "especiales",
+   "nombre": {
+    "es": "Especiales Indias",
+    "en": "Indian Specials",
+    "no": "Indiske spesialiteter",
+    "sv": "Indiska specialiteter",
+    "de": "Indische Spezialitäten",
+    "fi": "Intialaiset erikoisuudet",
+    "da": "Indiske specialiteter"
+   }
+  },
+  {
+   "id": "vegetarianos",
+   "nombre": {
+    "es": "Especialidades Vegetarianas Indias",
+    "en": "Indian Vegetarian Specialities",
+    "no": "Indiske vegetariske spesialiteter",
+    "sv": "Indiska vegetariska specialiteter",
+    "de": "Indische vegetarische Spezialitäten",
+    "fi": "Intialaiset kasvisruoat",
+    "da": "Indiske vegetariske specialiteter"
+   }
+  },
+  {
+   "id": "panes",
+   "nombre": {
+    "es": "Panes de la India",
+    "en": "Indian Breads",
+    "no": "Indiske brød",
+    "sv": "Indiska bröd",
+    "de": "Indische Brote",
+    "fi": "Intialaiset leivät",
+    "da": "Indiske brød"
+   }
+  },
+  {
+   "id": "sopas",
+   "nombre": {
+    "es": "Sopas",
+    "en": "Soups",
+    "no": "Supper",
+    "sv": "Supper",
+    "de": "Suppen",
+    "fi": "Keitot",
+    "da": "Supper"
+   }
+  },
+  {
+   "id": "biryani",
+   "nombre": {
+    "es": "Platos de Arroz Biryani",
+    "en": "Biryani Rice Dishes",
+    "no": "Biryani-retter",
+    "sv": "Biryani-rätter",
+    "de": "Biryani-Gerichte",
+    "fi": "Biryani-riisiruoat",
+    "da": "Biryani-retter"
+   }
+  },
+  {
+   "id": "arroz",
+   "nombre": {
+    "es": "Platos de Arroz",
+    "en": "Rice Dishes",
+    "no": "Risretter",
+    "sv": "Risrätter",
+    "de": "Reisgerichte",
+    "fi": "Riisiruoat",
+    "da": "Risretter"
+   }
+  },
+  {
+   "id": "infantil",
+   "nombre": {
+    "es": "Menú Infantil",
+    "en": "Kid’s Menu",
+    "no": "Barnemeny",
+    "sv": "Barnmeny",
+    "de": "Kindermenü",
+    "fi": "Lasten menu",
+    "da": "Børnemenu"
+   }
+  }
+ ],
+ "curry": {
+  "titulo": {
+   "es": "Crea tu Propio Curry",
+   "en": "Build Your Curry",
+   "no": "Sett sammen din egen curry",
+   "sv": "Skapa din egen curry",
+   "de": "Stellen Sie Ihr Curry zusammen",
+   "fi": "Kokoa oma currysi",
+   "da": "Sammensæt din egen karry"
+  },
+  "sub": {
+   "es": "Elige tu Ingrediente Principal y tu Salsa",
+   "en": "Choose Your Main Ingredient & Sauce",
+   "no": "Velg hovedingrediens og saus",
+   "sv": "välj huvudingrediens och sås",
+   "de": "Wählen Sie Ihre Hauptzutat und Sauce",
+   "fi": "Valitse pääraaka-aine ja kastike",
+   "da": "Vælg hovedingrediens og sauce"
+  },
+  "paso1": {
+   "es": "1.ELIGE TU PLATO PRINCIPAL",
+   "en": "1.CHOOSE YOUR MAIN",
+   "no": "1.VELG HOVEDINGREDIENS",
+   "sv": "1.VÄLJ HUVUDINGREDIENS",
+   "de": "1.WÄHLEN SIE IHRE HAUPTZUTAT",
+   "fi": "1. VALITSE PÄÄRAAKA-AINE",
+   "da": "1. VÆLG HOVEDINGREDIENS"
+  },
+  "paso2": {
+   "es": "2.ELIGE TU SALSA",
+   "en": "2.CHOOSE YOUR SAUCE",
+   "no": "2.VELG SAUS",
+   "sv": "2.VÄLJ SÅS",
+   "de": "2.WÄHLEN SIE IHRE SAUCE",
+   "fi": "2. VALITSE KASTIKE",
+   "da": "2. VÆLG SAUCE"
+  },
+  "salsas": [
+   {
+    "nombre": "Achari",
+    "desc": {
+     "es": "Salsa ácida con especias tradicionales de encurtido indio",
+     "en": "Tangy Sauce with Traditional Indian Pickling Spices",
+     "no": "Syrlig saus med tradisjonelle indiske krydder brukt til sylting",
+     "sv": "Syrlig sås med traditionella indiska kryddor för inläggning",
+     "de": "Säuerlich-würzige Sauce mit traditionellen indischen Einlegegewürzen",
+     "fi": "Kirpeä kastike, jossa on perinteisiä intialaisia pikkelöintimausteita",
+     "da": "Syrlig sauce med traditionelle indiske syltekrydderier"
+    }
+   },
+   {
+    "nombre": "Balti",
+    "desc": {
+     "es": "Salsa de tomate y cebolla preparada al wok con hierbas aromáticas y especias",
+     "en": "Wok-Style Tomato & Onion Sauce with Aromatic Herbs & Spices",
+     "no": "Tomat- og løksaus tilberedt i wok med aromatiske urter og krydder",
+     "sv": "Tomat- och löksås tillagad i wok med aromatiska örter och kryddor",
+     "de": "Tomaten-Zwiebel-Sauce nach Wok-Art mit aromatischen Kräutern und Gewürzen",
+     "fi": "Wokattu tomaatti-sipulikastike, aromaattisia yrttejä ja mausteita",
+     "da": "Woktilberedt tomat- og løgsauce med aromatiske urter og krydderier"
+    }
+   },
+   {
+    "nombre": "Chilli",
+    "desc": {
+     "es": "Salsa picante con chiles frescos, pimientos, cebolla y ajo",
+     "en": "Spicy Sauce with Fresh Chillies, Peppers, Onions & Garlic",
+     "no": "Sterk saus med fersk chili, paprika, løk og hvitløk",
+     "sv": "Stark sås med färsk chili, paprika, lök och vitlök",
+     "de": "Scharfe Sauce mit frischen Chilis, Paprika, Zwiebeln und Knoblauch",
+     "fi": "Tulinen kastike, tuoretta chiliä, paprikaa, sipulia ja valkosipulia",
+     "da": "Stærk sauce med frisk chili, peberfrugt, løg og hvidløg"
+    }
+   },
+   {
+    "nombre": "Curry",
+    "desc": {
+     "es": "Salsa india clásica con una mezcla suave de especias",
+     "en": "Classic Indian Sauce with a Smooth Blend of Spices",
+     "no": "Klassisk indisk saus med en mild krydderblanding",
+     "sv": "Klassisk indisk sås med en mild kryddblandning",
+     "de": "Klassische indische Sauce mit einer mild abgestimmten Gewürzmischung",
+     "fi": "Perinteinen intialainen kastike ja mieto mausteseos",
+     "da": "Klassisk indisk sauce med en mild krydderiblanding"
+    }
+   },
+   {
+    "nombre": "Do Pyaza",
+    "desc": {
+     "es": "Salsa intensa de cebolla con tomate y hierbas",
+     "en": "Rich Onion Sauce with Tomatoes & Herbs",
+     "no": "Kraftig løksaus med tomat og urter",
+     "sv": "Fyllig löksås med tomat och örter",
+     "de": "Gehaltvolle Zwiebelsauce mit Tomaten und Kräutern",
+     "fi": "Täyteläinen sipulikastike, tomaattia ja yrttejä",
+     "da": "Fyldig løgsauce med tomat og urter"
+    }
+   },
+   {
+    "nombre": "Jalfrezi",
+    "desc": {
+     "es": "Salsa salteada con pimientos, cebolla y especias",
+     "en": "Stir-Fried Sauce with Peppers, Onions & Spices",
+     "no": "Saus med wokstekt paprika, løk og krydder",
+     "sv": "Wokad sås med paprika, lök och kryddor",
+     "de": "Würzige Sauce mit Paprika und Zwiebeln nach Wok-Art.",
+     "fi": "Wokattu kastike, paprikaa, sipulia ja mausteita",
+     "da": "Woktilberedt sauce med peberfrugt, løg og krydderier"
+    }
+   },
+   {
+    "nombre": "Madras",
+    "desc": {
+     "es": "Salsa picante y aromática con chiles, tomate y especias fragantes",
+     "en": "Hot & Aromatic Sauce with Chillies, Tomatoes & Fragrant Spices",
+     "no": "Sterk og aromatisk saus med chili, tomat og duftende krydder",
+     "sv": "Stark och aromatisk sås med chili, tomat och doftande kryddor",
+     "de": "Scharfe, aromatische Sauce mit Chilis, Tomaten und duftenden Gewürzen",
+     "fi": "Tulinen, aromaattinen kastike, chiliä, tomaattia ja mausteita",
+     "da": "Stærk, aromatisk sauce med chili, tomat og duftende krydderier"
+    }
+   },
+   {
+    "nombre": "Rogan Josh",
+    "desc": {
+     "es": "Salsa de tomate cocinada lentamente con aromáticas especias de Cachemira",
+     "en": "Slow Cooked Tomato Based Sauce with Aromatic Kashmiri Spice",
+     "no": "Langkokt tomatsaus med aromatiske krydder fra Kashmir",
+     "sv": "Långkokt tomatsås med aromatiska kryddor från Kashmir",
+     "de": "Langsam gekochte Tomatensauce mit aromatischen Gewürzen aus Kaschmir",
+     "fi": "Hitaasti haudutettu tomaattikastike ja aromaattisia Kashmirin mausteita",
+     "da": "Langtidskogt tomatsauce med aromatiske krydderier fra Kashmir"
+    }
+   },
+   {
+    "nombre": "Tikka Masala",
+    "desc": {
+     "es": "Ingrediente principal a la parrilla en una cremosa salsa de tomate con especias y un toque dulce",
+     "en": "Grilled Main Ingredient in a Creamy Tomato Sauce with Spices & a Hint of Sweetness",
+     "no": "Grillet hovedingrediens i kremet tomatsaus med krydder og et hint av sødme",
+     "sv": "Grillad huvudingrediens i en krämig tomatsås med kryddor och en lätt sötma",
+     "de": "Gegrillte Hauptzutat in einer cremigen Tomatensauce mit Gewürzen und einer leicht süßlichen Note",
+     "fi": "Grillattu pääraaka-aine kermaisessa, mausteisessa tomaattikastikkeessa, jossa on hieman makeutta",
+     "da": "Grillet hovedingrediens i cremet tomatsauce med krydderier og et strejf af sødme"
+    }
+   },
+   {
+    "nombre": "Saag",
+    "desc": {
+     "es": "Cremosa y aromática salsa de espinacas con ajo y especias tradicionales",
+     "en": "Fragrant Creamy Spinach Sauce with Garlic & Traditional Spices",
+     "no": "Kremet og aromatisk spinatsaus med hvitløk og tradisjonelle krydder",
+     "sv": "Krämig och aromatisk spenatsås med vitlök och traditionella kryddor",
+     "de": "Aromatische, cremige Spinatsauce mit Knoblauch und traditionellen Gewürzen.",
+     "fi": "Aromaattinen, kermainen pinaattikastike, valkosipulia ja perinteisiä mausteita",
+     "da": "Aromatisk, cremet spinatsauce med hvidløg og traditionelle krydderier"
+    }
+   }
+  ]
+ },
+ "platos": [
+  {
+   "id": "1-papadums",
+   "num": 1,
+   "categoria": "entrantes",
+   "nombre": "Papadums",
+   "precio": 2.5,
+   "desc": {
+    "es": "con selección de encurtidos",
+    "en": "with Pickle Tray",
+    "no": "med et utvalg av pickles",
+    "sv": "med ett urval av pickles",
+    "de": "Mit einer Auswahl an eingelegtem Gemüse",
+    "fi": "Tarjoillaan pikkelöityjen kasvisten kanssa",
+    "da": "Med et udvalg af syltede grøntsager"
+   },
+   "alergenos": [
+    "leche",
+    "sulfitos"
+   ],
+   "vegetariano": true,
+   "combina": [
+    "34-butter-chicken",
+    "50-garlic-naan"
+   ],
+   "foto": "fotos/1-papadums.jpg",
+   "orientativa": true
+  },
+  {
+   "id": "2-vegetable-samosas",
+   "num": 2,
+   "categoria": "entrantes",
+   "nombre": "Vegetable Samosas",
+   "precio": 5.95,
+   "desc": {
+    "es": "Crujiente masa rellena de patata y guisantes especiados",
+    "en": "Crispy Spiced Potato & Pea Filled Pastry",
+    "no": "Sprø deig fylt med krydrede poteter og erter",
+    "sv": "Krispigt degskal fyllt med kryddad potatis och ärtor",
+    "de": "Knusprige Teigtaschen mit gewürzten Kartoffeln und Erbsen",
+    "fi": "Rapeat taikinataskut, täytteenä maustettua perunaa ja herneitä",
+    "da": "Sprøde dejpakker med krydrede kartofler og ærter"
+   },
+   "alergenos": [
+    "frutos_cascara",
+    "gluten"
+   ],
+   "vegetariano": true,
+   "combina": [
+    "34-butter-chicken",
+    "50-garlic-naan"
+   ],
+   "foto": "fotos/2-vegetable-samosas.jpg",
+   "orientativa": true
+  },
+  {
+   "id": "3-lamb-samosas",
+   "num": 3,
+   "categoria": "entrantes",
+   "nombre": "Lamb Samosas",
+   "precio": 7.95,
+   "desc": {
+    "es": "Crujiente masa rellena de cordero especiado",
+    "en": "Crispy Spiced Lamb Filled Pastry",
+    "no": "Sprø deig fylt med krydret lammekjøtt",
+    "sv": "Krispigt degskal fyllt med kryddat lammkött",
+    "de": "Knusprige Teigtaschen mit gewürztem Lammfleisch",
+    "fi": "Rapeat taikinataskut, täytteenä maustettua lampaanlihaa",
+    "da": "Sprøde dejpakker med krydret lammekød"
+   },
+   "alergenos": [
+    "gluten"
+   ],
+   "vegetariano": false,
+   "combina": [
+    "34-butter-chicken",
+    "50-garlic-naan"
+   ]
+  },
+  {
+   "id": "4-onion-bhaji",
+   "num": 4,
+   "categoria": "entrantes",
+   "nombre": "Onion Bhaji",
+   "precio": 5.95,
+   "desc": {
+    "es": "Buñuelos crujientes de cebolla especiada",
+    "en": "Crispy Spiced Onion Fritters",
+    "no": "Sprø, krydrede løkfritters",
+    "sv": "Krispiga, kryddade lökfritters",
+    "de": "Knusprige, gewürzte Zwiebelküchlein",
+    "fi": "Rapeat, mausteiset sipulifritterit",
+    "da": "Sprøde, krydrede løgfritter"
+   },
+   "alergenos": [
+    "frutos_cascara"
+   ],
+   "vegetariano": true,
+   "combina": [
+    "34-butter-chicken",
+    "50-garlic-naan"
+   ]
+  },
+  {
+   "id": "5-kurkuri-bhindi",
+   "num": 5,
+   "categoria": "entrantes",
+   "nombre": "Kurkuri Bhindi",
+   "precio": 5.95,
+   "desc": {
+    "es": "Okra frita crujiente con especias",
+    "en": "Okra Fries with Spices",
+    "no": "Sprøstekt okra med krydder",
+    "sv": "Krispigt friterad okra med kryddor",
+    "de": "Gebratene Okraschoten mit Gewürzen",
+    "fi": "Rapeaksi uppopaistettua okraa ja mausteita",
+    "da": "Sprødstegt okra med krydderier"
+   },
+   "alergenos": [],
+   "vegetariano": true,
+   "combina": [
+    "34-butter-chicken",
+    "50-garlic-naan"
+   ]
+  },
+  {
+   "id": "6-king-prawn-butterfly",
+   "num": 6,
+   "categoria": "entrantes",
+   "nombre": "King Prawn Butterfly",
+   "precio": 9.95,
+   "desc": {
+    "es": "Langostinos tigre fritos y empanados",
+    "en": "Fried King Prawns in Breadcrumbs",
+    "no": "Friterte og panerte tigerreker",
+    "sv": "Friterade och panerade tigerräkor",
+    "de": "Knusprig panierte Riesengarnelen",
+    "fi": "Rapeaksi leivitettyjä, uppopaistettuja jättikatkarapuja",
+    "da": "Sprøde, panerede og friturestegte kæmperejer"
+   },
+   "alergenos": [
+    "crustaceos",
+    "gluten",
+    "leche"
+   ],
+   "vegetariano": false,
+   "combina": [
+    "34-butter-chicken",
+    "50-garlic-naan"
+   ]
+  },
+  {
+   "id": "7-prawn-puri",
+   "num": 7,
+   "categoria": "entrantes",
+   "nombre": "Prawn Puri",
+   "precio": 8.95,
+   "desc": {
+    "es": "Gambas fritas con pan indio frito",
+    "en": "Fried Prawns with Indian Fried Bread",
+    "no": "Friterte reker servert med indisk fritert brød",
+    "sv": "Friterade räkor med friterat indiskt bröd",
+    "de": "Frittierte Garnelen mit indischem Fladenbrot",
+    "fi": "Uppopaistettuja katkarapuja ja intialaista uppopaistettua leipää",
+    "da": "Friturestegte rejer med indisk friturestegt brød"
+   },
+   "alergenos": [
+    "crustaceos",
+    "gluten",
+    "leche"
+   ],
+   "vegetariano": false,
+   "combina": [
+    "34-butter-chicken",
+    "50-garlic-naan"
+   ]
+  },
+  {
+   "id": "8-lamb-seekh-kebab-sizzler",
+   "num": 8,
+   "categoria": "tandoori",
+   "nombre": "Lamb Seekh Kebab Sizzler",
+   "precio": 14.95,
+   "media": 8.95,
+   "desc": {
+    "es": "Carne picada de cordero especiada, asada en brochetas",
+    "en": "Spiced Minced Lamb Grilled on Skewers",
+    "no": "Krydret lammekjøttdeig grillet på spyd",
+    "sv": "Kryddad lammfärs, grillad på spett",
+    "de": "Gewürztes Hackfleisch vom Lamm, am Spieß gegrillt",
+    "fi": "Maustettua lampaanjauhelihaa, grillattu vartaissa",
+    "da": "Krydret lammefars, grillet på spyd"
+   },
+   "alergenos": [],
+   "vegetariano": false,
+   "combina": [
+    "49-butter-naan",
+    "62-basmati-white-rice"
+   ]
+  },
+  {
+   "id": "9-lamb-tikka-sizzler",
+   "num": 9,
+   "categoria": "tandoori",
+   "nombre": "Lamb Tikka Sizzler",
+   "precio": 14.95,
+   "media": 8.95,
+   "desc": {
+    "es": "Tiernos trozos de cordero a la parrilla",
+    "en": "Tender Grilled Lamb",
+    "no": "Møre biter av grillet lammekjøtt",
+    "sv": "Möra bitar av grillat lammkött",
+    "de": "Zartes gegrilltes Lammfleisch",
+    "fi": "Mureaa grillattua lampaanlihaa",
+    "da": "Mørt, grillet lammekød"
+   },
+   "alergenos": [
+    "leche"
+   ],
+   "vegetariano": false,
+   "combina": [
+    "49-butter-naan",
+    "62-basmati-white-rice"
+   ]
+  },
+  {
+   "id": "10-chicken-tikka-sizzler",
+   "num": 10,
+   "categoria": "tandoori",
+   "nombre": "Chicken Tikka Sizzler",
+   "precio": 12.95,
+   "media": 8.95,
+   "desc": {
+    "es": "Tierno pollo a la parrilla",
+    "en": "Tender Grilled Chicken",
+    "no": "Mør, grillet kylling",
+    "sv": "Mör grillad kyckling",
+    "de": "Zartes gegrilltes Hähnchen",
+    "fi": "Mureaa grillattua kanaa",
+    "da": "Mør, grillet kylling"
+   },
+   "alergenos": [
+    "leche",
+    "mostaza"
+   ],
+   "vegetariano": false,
+   "combina": [
+    "49-butter-naan",
+    "62-basmati-white-rice"
+   ]
+  },
+  {
+   "id": "11-tandoori-chicken-sizzler",
+   "num": 11,
+   "categoria": "tandoori",
+   "nombre": "Tandoori Chicken Sizzler",
+   "precio": 13.95,
+   "media": 8.95,
+   "desc": {
+    "es": "Pollo especiado a la parrilla con sabor ahumado",
+    "en": "Spiced Smoky Grilled Chicken",
+    "no": "Krydret, grillet kylling med røyksmak",
+    "sv": "Kryddad grillad kyckling med rökig smak",
+    "de": "Gewürztes, rauchig gegrilltes Hähnchen",
+    "fi": "Mausteista grillattua kanaa, jossa on savuinen maku",
+    "da": "Krydret, grillet kylling med røget smag"
+   },
+   "alergenos": [
+    "leche"
+   ],
+   "vegetariano": false,
+   "combina": [
+    "49-butter-naan",
+    "62-basmati-white-rice"
+   ]
+  },
+  {
+   "id": "12-paneer-tikka-sizzler",
+   "num": 12,
+   "categoria": "tandoori",
+   "nombre": "Paneer Tikka Sizzler",
+   "precio": 11.95,
+   "media": 7.95,
+   "desc": {
+    "es": "Queso paneer a la parrilla con especias",
+    "en": "Grilled Cottage Cheese with Spices",
+    "no": "Grillet paneerost med krydder",
+    "sv": "Grillad paneerost med kryddor",
+    "de": "Gegrillter indischer Paneer-Käse mit Gewürzen",
+    "fi": "Grillattua paneer-juustoa ja mausteita",
+    "da": "Grillet paneerost med krydderier"
+   },
+   "alergenos": [
+    "leche"
+   ],
+   "vegetariano": true,
+   "combina": [
+    "49-butter-naan",
+    "62-basmati-white-rice"
+   ]
+  },
+  {
+   "id": "13-garlic-prawn",
+   "num": 13,
+   "categoria": "tandoori",
+   "nombre": "Garlic Prawn",
+   "precio": 15.95,
+   "desc": {
+    "es": "Langostinos tigre fritos con ajo",
+    "en": "Fried King Prawns with Garlic",
+    "no": "Friterte tigerreker med hvitløk",
+    "sv": "Friterade tigerräkor med vitlök",
+    "de": "Frittierte Riesengarnelen mit Knoblauch",
+    "fi": "Uppopaistettuja jättikatkarapuja ja valkosipulia",
+    "da": "Friturestegte kæmperejer med hvidløg"
+   },
+   "alergenos": [
+    "crustaceos",
+    "leche",
+    "sesamo"
+   ],
+   "vegetariano": false,
+   "combina": [
+    "49-butter-naan",
+    "62-basmati-white-rice"
+   ]
+  },
+  {
+   "id": "14-saffron-house-special-mix-grill-sizzler",
+   "num": 14,
+   "categoria": "tandoori",
+   "nombre": "Saffron House Special Mix Grill Sizzler",
+   "precio": 19.95,
+   "desc": {
+    "es": "Selección de entrantes indios",
+    "en": "Assortment of Indian Starters",
+    "no": "Et utvalg av indiske forretter",
+    "sv": "Ett urval av indiska förrätter",
+    "de": "Gemischte Grillspezialitäten nach Art des Hauses",
+    "fi": "Valikoima intialaisia alkupaloja",
+    "da": "Et udvalg af indiske forretter"
+   },
+   "alergenos": [
+    "crustaceos",
+    "leche",
+    "mostaza",
+    "sesamo"
+   ],
+   "vegetariano": false,
+   "combina": [
+    "49-butter-naan",
+    "62-basmati-white-rice"
+   ]
+  },
+  {
+   "id": "15-thai-chicken-cigars",
+   "num": 15,
+   "categoria": "thai",
+   "nombre": "Thai Chicken Cigars",
+   "precio": 8.95,
+   "desc": {
+    "es": "Rollitos de masa rellenos de pollo y zanahoria, cubiertos con sésamo",
+    "en": "Chicken & Carrot Pastry Rolls Topped with Sesame",
+    "no": "Deigruller fylt med kylling og gulrot, toppet med sesam",
+    "sv": "Degrullar fyllda med kyckling och morot, toppade med sesam",
+    "de": "Teigrollen mit Hähnchen und Karotte, mit Sesam bestreut",
+    "fi": "Kanalla ja porkkanalla täytetyt taikinarullat, päällä seesaminsiemeniä",
+    "da": "Dejruller med kylling og gulerod, drysset med sesam"
+   },
+   "alergenos": [
+    "gluten",
+    "sesamo",
+    "soja"
+   ],
+   "vegetariano": false,
+   "combina": [
+    "21-vegetables-gyoza",
+    "22-chicken-gyoza"
+   ]
+  },
+  {
+   "id": "16-thai-rice-paper-king-prawns",
+   "num": 16,
+   "categoria": "thai",
+   "nombre": "Thai Rice Paper King Prawns",
+   "precio": 8.95,
+   "desc": {
+    "es": "Langostinos tigre crujientes fritos en papel de arroz con salsa tailandesa",
+    "en": "Crispy King Prawns Fried in Rice Paper with Thai Sauce",
+    "no": "Sprø tigerreker innpakket i rispapir og fritert, servert med thaisaus",
+    "sv": "Krispiga tigerräkor friterade i rispapper med thailändsk sås",
+    "de": "Knusprige Riesengarnelen, in Reispapier frittiert, mit Thai-Sauce",
+    "fi": "Rapeita riisipaperiin käärittyjä, uppopaistettuja jättikatkarapuja ja thaikastiketta",
+    "da": "Sprøde kæmperejer, friturestegt i rispapir, med thaisauce"
+   },
+   "alergenos": [
+    "crustaceos"
+   ],
+   "vegetariano": false,
+   "combina": [
+    "21-vegetables-gyoza",
+    "22-chicken-gyoza"
+   ]
+  },
+  {
+   "id": "17-thai-twister-king-prawns",
+   "num": 17,
+   "categoria": "thai",
+   "nombre": "Thai Twister King Prawns",
+   "precio": 8.95,
+   "desc": {
+    "es": "Langostinos tigre dorados y rebozados",
+    "en": "Golden Battered King Prawns",
+    "no": "Gylne, panerte tigerreker",
+    "sv": "Gyllene, frityrpanerade tigerräkor",
+    "de": "Goldbraun panierte Riesengarnelen",
+    "fi": "Kullanruskeaksi taikinoituja jättikatkarapuja",
+    "da": "Gyldne kæmperejer i sprød dej"
+   },
+   "alergenos": [
+    "crustaceos",
+    "gluten"
+   ],
+   "vegetariano": false,
+   "combina": [
+    "21-vegetables-gyoza",
+    "22-chicken-gyoza"
+   ]
+  },
+  {
+   "id": "18-vegetable-spring-rolls",
+   "num": 18,
+   "categoria": "thai",
+   "nombre": "Vegetable Spring Rolls",
+   "precio": 5.95,
+   "desc": {
+    "es": "Rollitos crujientes rellenos de verduras con salsa tailandesa",
+    "en": "Crispy Pastry Rolls Filled with Vegetables & Thai Sauce",
+    "no": "Sprø vårruller fylt med grønnsaker og servert med thaisaus",
+    "sv": "Krispiga vårrullar fyllda med grönsaker och thailändsk sås",
+    "de": "Knusprige Teigrollen mit Gemüse und Thai-Sauce",
+    "fi": "Rapeat kasviskevätkääryleet ja thaikastiketta",
+    "da": "Sprøde forårsruller med grøntsager og thaisauce"
+   },
+   "alergenos": [
+    "gluten"
+   ],
+   "vegetariano": true,
+   "combina": [
+    "21-vegetables-gyoza",
+    "22-chicken-gyoza"
+   ]
+  },
+  {
+   "id": "19-chicken-spring-rolls",
+   "num": 19,
+   "categoria": "thai",
+   "nombre": "Chicken Spring Rolls",
+   "precio": 7.95,
+   "desc": {
+    "es": "Rollitos crujientes rellenos de pollo con salsa tailandesa",
+    "en": "Crispy Pastry Rolls Filled with Chicken & Thai Sauce",
+    "no": "Sprø vårruller fylt med kylling og servert med thaisaus",
+    "sv": "Krispiga vårrullar fyllda med kyckling och thailändsk sås",
+    "de": "Knusprige Teigrollen mit Hähnchen und Thai-Sauce",
+    "fi": "Rapeat kanakevätkääryleet ja thaikastiketta",
+    "da": "Sprøde forårsruller med kylling og thaisauce"
+   },
+   "alergenos": [
+    "apio",
+    "gluten",
+    "sesamo",
+    "soja"
+   ],
+   "vegetariano": false,
+   "combina": [
+    "21-vegetables-gyoza",
+    "22-chicken-gyoza"
+   ]
+  },
+  {
+   "id": "20-duck-spring-rolls",
+   "num": 20,
+   "categoria": "thai",
+   "nombre": "Duck Spring Rolls",
+   "precio": 7.95,
+   "desc": {
+    "es": "Rollitos crujientes rellenos de pato con salsa tailandesa",
+    "en": "Crispy Pastry Rolls Filled with Duck & Thai Sauce",
+    "no": "Sprø vårruller fylt med and og servert med thaisaus",
+    "sv": "Krispiga vårrullar fyllda med anka och thailändsk sås",
+    "de": "Knusprige Teigrollen mit Ente und Thai-Sauce",
+    "fi": "Rapeat ankkakevätkääryleet ja thaikastiketta",
+    "da": "Sprøde forårsruller med and og thaisauce"
+   },
+   "alergenos": [
+    "gluten",
+    "sesamo",
+    "soja"
+   ],
+   "vegetariano": false,
+   "combina": [
+    "21-vegetables-gyoza",
+    "22-chicken-gyoza"
+   ]
+  },
+  {
+   "id": "21-vegetables-gyoza",
+   "num": 21,
+   "categoria": "thai",
+   "nombre": "Vegetables Gyoza",
+   "precio": 6.95,
+   "desc": {
+    "es": "Gyozas de verduras a la plancha con salsa tailandesa",
+    "en": "Pan Fried Vegetable Dumplings with Thai Sauce",
+    "no": "Pannestekte grønnsaksgyoza med thaisaus",
+    "sv": "Pannstekta grönsaksgyoza med thailändsk sås",
+    "de": "In der Pfanne gebratene Gemüse-Teigtaschen mit Thai-Sauce",
+    "fi": "Pannulla paistetut kasvisgyozat ja thaikastiketta",
+    "da": "Pandestegte grøntsagsgyoza med thaisauce"
+   },
+   "alergenos": [
+    "gluten",
+    "soja"
+   ],
+   "vegetariano": true,
+   "combina": [
+    "22-chicken-gyoza"
+   ]
+  },
+  {
+   "id": "22-chicken-gyoza",
+   "num": 22,
+   "categoria": "thai",
+   "nombre": "Chicken Gyoza",
+   "precio": 6.95,
+   "desc": {
+    "es": "Gyozas de pollo a la plancha con salsa tailandesa",
+    "en": "Pan Fried Chicken Dumplings & Thai Sauce",
+    "no": "Pannestekte kyllinggyoza med thaisaus",
+    "sv": "Pannstekta kycklinggyoza med thailändsk sås",
+    "de": "In der Pfanne gebratene Hähnchen-Teigtaschen mit Thai-Sauce",
+    "fi": "Pannulla paistetut kanagyozat ja thaikastiketta",
+    "da": "Pandestegte kyllingegyoza med thaisauce"
+   },
+   "alergenos": [
+    "gluten",
+    "sesamo",
+    "soja"
+   ],
+   "vegetariano": false,
+   "combina": [
+    "21-vegetables-gyoza"
+   ]
+  },
+  {
+   "id": "23-squid-gyoza",
+   "num": 23,
+   "categoria": "thai",
+   "nombre": "Squid Gyoza",
+   "precio": 7.95,
+   "desc": {
+    "es": "Gyozas de calamar a la plancha con tinta negra",
+    "en": "Pan Fried Squid Dumplings with Black Ink",
+    "no": "Pannestekte blekksprutgyoza med svart blekk",
+    "sv": "Pannstekta bläckfiskgyoza med svart bläck",
+    "de": "In der Pfanne gebratene Tintenfisch-Teigtaschen mit Tintenfischtinte",
+    "fi": "Pannulla paistetut kalmarigyozat ja mustaa kalmarinmustetta",
+    "da": "Pandestegte blækspruttegyoza med sort blæk"
+   },
+   "alergenos": [
+    "crustaceos",
+    "gluten",
+    "leche",
+    "pescado",
+    "soja"
+   ],
+   "vegetariano": false,
+   "combina": [
+    "21-vegetables-gyoza",
+    "22-chicken-gyoza"
+   ]
+  },
+  {
+   "id": "24-chef-s-salad",
+   "num": 24,
+   "categoria": "thai",
+   "nombre": "Chef's Salad",
+   "precio": 7.95,
+   "desc": {
+    "es": "Ensalada fresca de verduras de temporada",
+    "en": "Fresh Seasonal Vegetable Salad",
+    "no": "Frisk salat med sesongens grønnsaker",
+    "sv": "Fräsch sallad med säsongens grönsaker",
+    "de": "Frischer Salat aus saisonalem Gemüse",
+    "fi": "Raikas salaatti kauden kasviksista",
+    "da": "Frisk salat med sæsonens grøntsager"
+   },
+   "alergenos": [],
+   "vegetariano": true,
+   "combina": [
+    "21-vegetables-gyoza",
+    "22-chicken-gyoza"
+   ]
+  },
+  {
+   "id": "25-french-fries",
+   "num": 25,
+   "categoria": "thai",
+   "nombre": "French Fries",
+   "precio": 3.95,
+   "desc": {
+    "es": "Patatas fritas doradas y crujientes",
+    "en": "Crispy Golden Potatoes",
+    "no": "Gylne og sprø pommes frites",
+    "sv": "Gyllene och krispiga pommes frites",
+    "de": "Knusprige, goldbraune Pommes frites",
+    "fi": "Kullanruskeat ja rapeat ranskalaiset",
+    "da": "Gyldne, sprøde pommes frites"
+   },
+   "alergenos": [],
+   "vegetariano": true,
+   "combina": [
+    "21-vegetables-gyoza",
+    "22-chicken-gyoza"
+   ]
+  },
+  {
+   "id": "26-chicken",
+   "num": 26,
+   "categoria": "curry",
+   "nombre": "Chicken",
+   "precio": 13.95,
+   "desc": {
+    "es": "Pollo tierno marinado",
+    "en": "Tender Marinated Chicken",
+    "no": "Mør, marinert kylling",
+    "sv": "Mör marinerad kyckling",
+    "de": "Zartes mariniertes Hähnchen",
+    "fi": "Mureaa marinoitua kanaa",
+    "da": "Mør, marineret kylling"
+   },
+   "alergenos": [],
+   "vegetariano": false,
+   "salsas": true,
+   "combina": [
+    "50-garlic-naan",
+    "62-basmati-white-rice"
+   ]
+  },
+  {
+   "id": "27-chicken-tikka",
+   "num": 27,
+   "categoria": "curry",
+   "nombre": "Chicken Tikka",
+   "precio": 14.95,
+   "desc": {
+    "es": "Pollo tierno a la parrilla",
+    "en": "Tender Grilled Chicken",
+    "no": "Mør, grillet kylling",
+    "sv": "Mör grillad kyckling",
+    "de": "Zartes gegrilltes Hähnchen",
+    "fi": "Mureaa grillattua kanaa",
+    "da": "Mør, grillet kylling"
+   },
+   "alergenos": [],
+   "vegetariano": false,
+   "salsas": true,
+   "combina": [
+    "50-garlic-naan",
+    "62-basmati-white-rice"
+   ]
+  },
+  {
+   "id": "28-lamb",
+   "num": 28,
+   "categoria": "curry",
+   "nombre": "Lamb",
+   "precio": 14.95,
+   "desc": {
+    "es": "Cordero marinado",
+    "en": "Marinated Lamb",
+    "no": "Marinert lammekjøtt",
+    "sv": "Marinerat lammkött",
+    "de": "Mariniertes Lammfleisch",
+    "fi": "Marinoitua lampaanlihaa",
+    "da": "Marineret lammekød"
+   },
+   "alergenos": [],
+   "vegetariano": false,
+   "salsas": true,
+   "combina": [
+    "50-garlic-naan",
+    "62-basmati-white-rice"
+   ]
+  },
+  {
+   "id": "29-lamb-tikka",
+   "num": 29,
+   "categoria": "curry",
+   "nombre": "Lamb Tikka",
+   "precio": 15.95,
+   "desc": {
+    "es": "Cordero tierno a la parrilla",
+    "en": "Tender Grilled Lamb",
+    "no": "Mørt, grillet lammekjøtt",
+    "sv": "Mört grillat lammkött",
+    "de": "Zartes gegrilltes Lammfleisch",
+    "fi": "Mureaa grillattua lampaanlihaa",
+    "da": "Mørt, grillet lammekød"
+   },
+   "alergenos": [],
+   "vegetariano": false,
+   "salsas": true,
+   "combina": [
+    "50-garlic-naan",
+    "62-basmati-white-rice"
+   ]
+  },
+  {
+   "id": "30-king-prawns",
+   "num": 30,
+   "categoria": "curry",
+   "nombre": "King Prawns",
+   "precio": 16.95,
+   "desc": {
+    "es": "Langostinos tigre marinados",
+    "en": "Marinated King Prawns",
+    "no": "Marinerte tigerreker",
+    "sv": "Marinerade tigerräkor",
+    "de": "Marinierte Riesengarnelen",
+    "fi": "Marinoituja jättikatkarapuja",
+    "da": "Marinerede kæmperejer"
+   },
+   "alergenos": [
+    "crustaceos"
+   ],
+   "vegetariano": false,
+   "salsas": true,
+   "combina": [
+    "50-garlic-naan",
+    "62-basmati-white-rice"
+   ]
+  },
+  {
+   "id": "31-paneer",
+   "num": 31,
+   "categoria": "curry",
+   "nombre": "Paneer",
+   "precio": 11.95,
+   "desc": {
+    "es": "Queso paneer indio",
+    "en": "Indian Cottage Cheese",
+    "no": "Indisk paneerost",
+    "sv": "Indisk paneerost",
+    "de": "Indischer Frischkäse",
+    "fi": "Intialaista paneer-juustoa",
+    "da": "Indisk paneerost"
+   },
+   "alergenos": [],
+   "vegetariano": true,
+   "salsas": true,
+   "combina": [
+    "50-garlic-naan",
+    "62-basmati-white-rice"
+   ]
+  },
+  {
+   "id": "32-vegetables",
+   "num": 32,
+   "categoria": "curry",
+   "nombre": "Vegetables",
+   "precio": 9.95,
+   "desc": {
+    "es": "Verduras de temporada",
+    "en": "Seasonal Vegetables",
+    "no": "Sesongens grønnsaker",
+    "sv": "Säsongens grönsaker",
+    "de": "Saisonales Gemüse",
+    "fi": "Kauden kasviksia",
+    "da": "Sæsonens grøntsager"
+   },
+   "alergenos": [],
+   "vegetariano": true,
+   "salsas": true,
+   "combina": [
+    "50-garlic-naan",
+    "62-basmati-white-rice"
+   ]
+  },
+  {
+   "id": "33-soy-meat",
+   "num": 33,
+   "categoria": "curry",
+   "nombre": "Soy Meat",
+   "precio": 11.95,
+   "desc": {
+    "es": "Carne vegetal a base de soja",
+    "en": "Plant-Based Meat",
+    "no": "Plantebasert kjøtt laget av soya",
+    "sv": "Växtbaserat kött av soja",
+    "de": "Fleischalternative auf Sojabasis",
+    "fi": "Soijapohjaista kasviproteiinia",
+    "da": "Plantebaseret kødalternativ af soja"
+   },
+   "alergenos": [
+    "soja"
+   ],
+   "vegetariano": true,
+   "salsas": true,
+   "combina": [
+    "50-garlic-naan",
+    "62-basmati-white-rice"
+   ]
+  },
+  {
+   "id": "34-butter-chicken",
+   "num": 34,
+   "categoria": "especiales",
+   "nombre": "Butter Chicken",
+   "precio": 13.95,
+   "desc": {
+    "es": "Pollo en una cremosa salsa de curry con mantequilla",
+    "en": "Chicken in Creamy Buttery Curry",
+    "no": "Kylling i kremet currysaus med smør",
+    "sv": "Kyckling i en krämig currysås med smör",
+    "de": "Hähnchen in cremiger Currysauce mit Butter",
+    "fi": "Kanaa kermaisessa currykastikkeessa ja voita",
+    "da": "Kylling i en cremet karrysauce med smør"
+   },
+   "alergenos": [
+    "leche"
+   ],
+   "vegetariano": false,
+   "foto": "fotos/34-butter-chicken.jpg",
+   "orientativa": true,
+   "combina": [
+    "50-garlic-naan",
+    "62-basmati-white-rice"
+   ]
+  },
+  {
+   "id": "35-shahi-paneer",
+   "num": 35,
+   "categoria": "especiales",
+   "nombre": "Shahi Paneer",
+   "precio": 11.95,
+   "desc": {
+    "es": "Queso paneer en un curry suave y cremoso",
+    "en": "Cottage Cheese in a Mild Creamy Curry",
+    "no": "Paneerost i en mild og kremet curry",
+    "sv": "Paneerost i en mild och krämig curry",
+    "de": "Paneer-Käse in milder, cremiger Currysauce",
+    "fi": "Paneer-juustoa miedossa, kermaisessa curryssa",
+    "da": "Paneerost i en mild og cremet karry"
+   },
+   "alergenos": [
+    "leche"
+   ],
+   "vegetariano": true,
+   "combina": [
+    "50-garlic-naan",
+    "65-basmati-jeera-rice"
+   ]
+  },
+  {
+   "id": "36-mutter-paneer",
+   "num": 36,
+   "categoria": "especiales",
+   "nombre": "Mutter Paneer",
+   "precio": 11.95,
+   "desc": {
+    "es": "Queso paneer con guisantes en salsa de curry",
+    "en": "Cottage Cheese with Green Peas Curry",
+    "no": "Paneerost med erter i currysaus",
+    "sv": "Paneerost med ärtor i currysås",
+    "de": "Paneer-Käse mit Erbsen in Currysauce",
+    "fi": "Paneer-juustoa ja herneitä currykastikkeessa",
+    "da": "Paneerost med ærter i karrysauce"
+   },
+   "alergenos": [
+    "leche"
+   ],
+   "vegetariano": true,
+   "combina": [
+    "50-garlic-naan",
+    "65-basmati-jeera-rice"
+   ]
+  },
+  {
+   "id": "37-palak-paneer",
+   "num": 37,
+   "categoria": "especiales",
+   "nombre": "Palak Paneer",
+   "precio": 11.95,
+   "desc": {
+    "es": "Queso paneer en curry de espinacas",
+    "en": "Cottage Cheese in Spinach Curry",
+    "no": "Paneerost i spinatcurry",
+    "sv": "Paneerost i spenatcurry",
+    "de": "Paneer-Käse in Spinatcurry",
+    "fi": "Paneer-juustoa pinaatticurryssa",
+    "da": "Paneerost i spinatkarry"
+   },
+   "alergenos": [
+    "leche"
+   ],
+   "vegetariano": true,
+   "combina": [
+    "50-garlic-naan",
+    "65-basmati-jeera-rice"
+   ]
+  },
+  {
+   "id": "38-saag-bhaji",
+   "num": 38,
+   "categoria": "vegetarianos",
+   "nombre": "Saag Bhaji",
+   "precio": 9.95,
+   "desc": {
+    "es": "Espinacas cocinadas con especias aromáticas",
+    "en": "Spinach Cooked with Aromatic Spices",
+    "no": "Spinat tilberedt med aromatiske krydder",
+    "sv": "Spenat tillagad med aromatiska kryddor",
+    "de": "Spinat mit aromatischen Gewürzen",
+    "fi": "Pinaattia aromaattisilla mausteilla",
+    "da": "Spinat tilberedt med aromatiske krydderier"
+   },
+   "alergenos": [],
+   "alergenos_por_idioma": {
+    "es": [],
+    "en": [
+     "leche"
+    ],
+    "no": [],
+    "sv": [],
+    "de": [],
+    "fi": [],
+    "da": []
+   },
+   "vegetariano": true,
+   "combina": [
+    "50-garlic-naan",
+    "62-basmati-white-rice"
+   ]
+  },
+  {
+   "id": "39-mushroom-bhaji",
+   "num": 39,
+   "categoria": "vegetarianos",
+   "nombre": "Mushroom Bhaji",
+   "precio": 9.95,
+   "desc": {
+    "es": "Curry de champiñones especiado",
+    "en": "Spiced Mushroom Curry",
+    "no": "Krydret sjampinjongcurry",
+    "sv": "Kryddad champinjoncurry",
+    "de": "Würziges Champignoncurry",
+    "fi": "Mausteinen herkkusienicurry",
+    "da": "Krydret champignonkarry"
+   },
+   "alergenos": [
+    "leche"
+   ],
+   "alergenos_por_idioma": {
+    "es": [
+     "leche"
+    ],
+    "en": [],
+    "no": [
+     "leche"
+    ],
+    "sv": [
+     "leche"
+    ],
+    "de": [
+     "leche"
+    ],
+    "fi": [
+     "leche"
+    ],
+    "da": [
+     "leche"
+    ]
+   },
+   "vegetariano": true,
+   "combina": [
+    "50-garlic-naan",
+    "62-basmati-white-rice"
+   ]
+  },
+  {
+   "id": "40-mixed-vegetable-curry",
+   "num": 40,
+   "categoria": "vegetarianos",
+   "nombre": "Mixed Vegetable Curry",
+   "precio": 9.95,
+   "desc": {
+    "es": "Verduras de temporada en curry clásico",
+    "en": "Seasonal Vegetables in Classic Curry",
+    "no": "Sesongens grønnsaker i klassisk curry",
+    "sv": "Säsongens grönsaker i klassisk curry",
+    "de": "Saisongemüse in klassischer Currysauce",
+    "fi": "Kauden kasviksia perinteisessä curryssa",
+    "da": "Sæsonens grøntsager i klassisk karry"
+   },
+   "alergenos": [
+    "leche"
+   ],
+   "vegetariano": true,
+   "combina": [
+    "50-garlic-naan",
+    "62-basmati-white-rice"
+   ]
+  },
+  {
+   "id": "41-malai-kofta",
+   "num": 41,
+   "categoria": "vegetarianos",
+   "nombre": "Malai Kofta",
+   "precio": 12.95,
+   "desc": {
+    "es": "Suaves albóndigas de verduras en curry cremoso",
+    "en": "Soft Vegetable Dumplings in Creamy Curry",
+    "no": "Myke grønnsaksboller i kremet curry",
+    "sv": "Mjuka grönsaksbollar i krämig curry",
+    "de": "Weiche Gemüsebällchen in cremiger Currysauce",
+    "fi": "Pehmeitä kasvispyöryköitä kermaisessa curryssa",
+    "da": "Bløde grøntsagsboller i cremet karry"
+   },
+   "alergenos": [
+    "frutos_cascara",
+    "gluten",
+    "leche"
+   ],
+   "vegetariano": true,
+   "combina": [
+    "50-garlic-naan",
+    "62-basmati-white-rice"
+   ]
+  },
+  {
+   "id": "42-navratan-korma",
+   "num": 42,
+   "categoria": "vegetarianos",
+   "nombre": "Navratan Korma",
+   "precio": 12.95,
+   "desc": {
+    "es": "Verduras variadas en un curry cremoso con frutos secos",
+    "en": "Mixed Vegetables in Creamy Nutty Curry",
+    "no": "Blandede grønnsaker i kremet curry med nøtter",
+    "sv": "Blandade grönsaker i en krämig curry med nötter",
+    "de": "Gemischtes Gemüse in cremiger Currysauce mit Nüssen",
+    "fi": "Kasvissekoitus kermaisessa curryssa ja pähkinöitä",
+    "da": "Blandede grøntsager i cremet karry med nødder"
+   },
+   "alergenos": [
+    "frutos_cascara",
+    "leche"
+   ],
+   "vegetariano": true,
+   "combina": [
+    "50-garlic-naan",
+    "62-basmati-white-rice"
+   ]
+  },
+  {
+   "id": "43-aloo-gobi",
+   "num": 43,
+   "categoria": "vegetarianos",
+   "nombre": "Aloo Gobi",
+   "precio": 9.95,
+   "desc": {
+    "es": "Curry especiado de patata y coliflor",
+    "en": "Spiced Potato & Cauliflower Curry",
+    "no": "Krydret curry med potet og blomkål",
+    "sv": "Kryddad curry med potatis och blomkål",
+    "de": "Würziges Curry mit Kartoffeln und Blumenkohl",
+    "fi": "Mausteinen peruna-kukkakaalicurry",
+    "da": "Krydret karry med kartofler og blomkål"
+   },
+   "alergenos": [],
+   "vegetariano": true,
+   "combina": [
+    "50-garlic-naan",
+    "62-basmati-white-rice"
+   ]
+  },
+  {
+   "id": "44-tadka-dal",
+   "num": 44,
+   "categoria": "vegetarianos",
+   "nombre": "Tadka Dal",
+   "precio": 9.95,
+   "desc": {
+    "es": "Curry especiado de lentejas",
+    "en": "Spiced Lentil Curry",
+    "no": "Krydret linsecurry",
+    "sv": "Kryddad linscurry",
+    "de": "Würziges Linsencurry",
+    "fi": "Mausteinen linssicurry",
+    "da": "Krydret linsekarry"
+   },
+   "alergenos": [
+    "leche"
+   ],
+   "vegetariano": true,
+   "combina": [
+    "50-garlic-naan",
+    "62-basmati-white-rice"
+   ]
+  },
+  {
+   "id": "45-dal-makhani",
+   "num": 45,
+   "categoria": "vegetarianos",
+   "nombre": "Dal Makhani",
+   "precio": 11.95,
+   "desc": {
+    "es": "Lentejas negras cocinadas lentamente con mantequilla y especias",
+    "en": "Slow-Cooked Black Lentils with Butter & Spices",
+    "no": "Langkokte svarte linser med smør og krydder",
+    "sv": "Svarta linser långkokta med smör och kryddor",
+    "de": "Langsam gekochte schwarze Linsen mit Butter und Gewürzen",
+    "fi": "Hitaasti haudutettuja mustia linssejä, voita ja mausteita",
+    "da": "Langtidskogte sorte linser med smør og krydderier"
+   },
+   "alergenos": [
+    "leche"
+   ],
+   "vegetariano": true,
+   "combina": [
+    "50-garlic-naan",
+    "62-basmati-white-rice"
+   ]
+  },
+  {
+   "id": "46-chapatti",
+   "num": 46,
+   "categoria": "panes",
+   "nombre": "Chapatti",
+   "precio": 2.95,
+   "desc": {
+    "es": "Pan plano tradicional indio",
+    "en": "Traditional Indian Flatbread",
+    "no": "Tradisjonelt indisk flatbrød",
+    "sv": "Traditionellt indiskt tunnbröd",
+    "de": "Traditionelles indisches Fladenbrot",
+    "fi": "Perinteinen intialainen ohutleipä",
+    "da": "Traditionelt indisk fladbrød"
+   },
+   "alergenos": [
+    "gluten",
+    "leche"
+   ],
+   "vegetariano": true,
+   "combina": [
+    "34-butter-chicken",
+    "44-tadka-dal"
+   ]
+  },
+  {
+   "id": "47-tandoori-roti",
+   "num": 47,
+   "categoria": "panes",
+   "nombre": "Tandoori Roti",
+   "precio": 2.95,
+   "desc": {
+    "es": "Pan plano indio cocido en horno de barro",
+    "en": "Indian Flatbread Cooked in a Clay Oven",
+    "no": "Indisk flatbrød stekt i leirovn",
+    "sv": "Indiskt tunnbröd tillagat i lerugn",
+    "de": "Indisches Fladenbrot aus dem Lehmofen",
+    "fi": "Saviuunissa paistettu intialainen ohutleipä",
+    "da": "Indisk fladbrød bagt i lerovn"
+   },
+   "alergenos": [
+    "gluten",
+    "leche"
+   ],
+   "vegetariano": true,
+   "combina": [
+    "34-butter-chicken",
+    "44-tadka-dal"
+   ]
+  },
+  {
+   "id": "48-naan-bread",
+   "num": 48,
+   "categoria": "panes",
+   "nombre": "Naan bread",
+   "precio": 2.95,
+   "desc": {
+    "es": "Pan plano suave horneado en horno de barro",
+    "en": "Soft Flatbread Baked in a Clay Oven",
+    "no": "Mykt flatbrød bakt i leirovn",
+    "sv": "Mjukt tunnbröd bakat i lerugn",
+    "de": "Weiches Fladenbrot aus dem Lehmofen",
+    "fi": "Saviuunissa paistettu pehmeä ohutleipä",
+    "da": "Blødt fladbrød bagt i lerovn"
+   },
+   "alergenos": [
+    "gluten",
+    "huevo",
+    "leche"
+   ],
+   "vegetariano": true,
+   "combina": [
+    "34-butter-chicken",
+    "44-tadka-dal"
+   ]
+  },
+  {
+   "id": "49-butter-naan",
+   "num": 49,
+   "categoria": "panes",
+   "nombre": "Butter Naan",
+   "precio": 3.5,
+   "desc": {
+    "es": "Pan plano suave cubierto con mantequilla",
+    "en": "Soft Flatbread Topped with Butter",
+    "no": "Mykt flatbrød med smør",
+    "sv": "Mjukt tunnbröd toppat med smör",
+    "de": "Weiches Fladenbrot mit Butter",
+    "fi": "Pehmeä ohutleipä, päällä voita",
+    "da": "Blødt fladbrød med smør"
+   },
+   "alergenos": [
+    "gluten",
+    "huevo",
+    "leche"
+   ],
+   "vegetariano": true,
+   "combina": [
+    "34-butter-chicken",
+    "44-tadka-dal"
+   ]
+  },
+  {
+   "id": "50-garlic-naan",
+   "num": 50,
+   "categoria": "panes",
+   "nombre": "Garlic Naan",
+   "precio": 3.5,
+   "desc": {
+    "es": "Pan plano suave cubierto con mantequilla y ajo",
+    "en": "Soft Flatbread Topped with Butter & Garlic",
+    "no": "Mykt flatbrød med smør og hvitløk",
+    "sv": "Mjukt tunnbröd toppat med smör och vitlök",
+    "de": "Weiches Fladenbrot mit Butter und Knoblauch",
+    "fi": "Pehmeä ohutleipä, päällä voita ja valkosipulia",
+    "da": "Blødt fladbrød med smør og hvidløg"
+   },
+   "alergenos": [
+    "gluten",
+    "huevo",
+    "leche"
+   ],
+   "vegetariano": true,
+   "foto": "fotos/50-garlic-naan.jpg",
+   "orientativa": true,
+   "combina": [
+    "34-butter-chicken",
+    "45-dal-makhani"
+   ]
+  },
+  {
+   "id": "51-cheese-naan",
+   "num": 51,
+   "categoria": "panes",
+   "nombre": "Cheese Naan",
+   "precio": 3.5,
+   "desc": {
+    "es": "Pan plano suave cubierto con mantequilla y relleno de queso",
+    "en": "Soft Flatbread Topped with Butter & Stuffed with Cheese",
+    "no": "Mykt flatbrød med smør, fylt med ost",
+    "sv": "Mjukt tunnbröd toppat med smör och fyllt med ost",
+    "de": "Weiches Fladenbrot mit Butter und Käsefüllung",
+    "fi": "Pehmeä juustotäytteinen ohutleipä, päällä voita",
+    "da": "Blødt fladbrød med smør og ostefyld"
+   },
+   "alergenos": [
+    "gluten",
+    "huevo",
+    "leche"
+   ],
+   "vegetariano": true,
+   "combina": [
+    "34-butter-chicken",
+    "44-tadka-dal"
+   ]
+  },
+  {
+   "id": "52-keema-naan-stuffed",
+   "num": 52,
+   "categoria": "panes",
+   "nombre": "Keema Naan Stuffed",
+   "precio": 4.95,
+   "desc": {
+    "es": "Pan plano suave relleno y cubierto con mantequilla, con carne picada especiada",
+    "en": "Soft Flatbread Topped with Butter & Stuffed with Spiced Minced Meat",
+    "no": "Mykt flatbrød fylt med krydret kjøttdeig og toppet med smør",
+    "sv": "Mjukt tunnbröd fyllt med kryddad köttfärs och toppat med smör",
+    "de": "Weiches Fladenbrot mit gewürzter Hackfleischfüllung und Butter",
+    "fi": "Pehmeä ohutleipä, täytteenä maustettua jauhelihaa, päällä voita",
+    "da": "Blødt fladbrød med krydret hakket kød og smør"
+   },
+   "alergenos": [
+    "gluten",
+    "huevo",
+    "leche"
+   ],
+   "vegetariano": false,
+   "combina": [
+    "34-butter-chicken",
+    "44-tadka-dal"
+   ]
+  },
+  {
+   "id": "53-peshawari-naan",
+   "num": 53,
+   "categoria": "panes",
+   "nombre": "Peshawari Naan",
+   "precio": 4.95,
+   "desc": {
+    "es": "Pan plano suave cubierto con mantequilla y relleno de frutas secas y frutos secos",
+    "en": "Soft Flatbread Topped with Butter & Stuffed with Dried Fruits & Nuts",
+    "no": "Mykt flatbrød med smør, fylt med tørket frukt og nøtter",
+    "sv": "Mjukt tunnbröd toppat med smör och fyllt med torkad frukt och nötter",
+    "de": "Weiches Fladenbrot mit Butter, Trockenfrüchten und Nüssen gefüllt",
+    "fi": "Pehmeä ohutleipä, täytteenä kuivattuja hedelmiä ja pähkinöitä, päällä voita",
+    "da": "Blødt fladbrød med smør, fyldt med tørret frugt og nødder"
+   },
+   "alergenos": [
+    "frutos_cascara",
+    "gluten",
+    "huevo",
+    "leche"
+   ],
+   "vegetariano": false,
+   "combina": [
+    "34-butter-chicken",
+    "44-tadka-dal"
+   ]
+  },
+  {
+   "id": "54-mushroom-soup",
+   "num": 54,
+   "categoria": "sopas",
+   "nombre": "Mushroom Soup",
+   "precio": 6.95,
+   "desc": {
+    "es": "Caldo ligero de champiñones",
+    "en": "Clear Mushroom Soup Broth",
+    "no": "Lett sjampinjongbuljong",
+    "sv": "Lätt champinjonbuljong",
+    "de": "Leichte Champignonbrühe",
+    "fi": "Kevyt herkkusieniliemi",
+    "da": "Let champignonbouillon"
+   },
+   "alergenos": [],
+   "alergenos_por_idioma": {
+    "es": [],
+    "en": [
+     "gluten",
+     "leche",
+     "soja"
+    ],
+    "no": [],
+    "sv": [],
+    "de": [],
+    "fi": [],
+    "da": []
+   },
+   "vegetariano": false,
+   "vegetariano_por_idioma": {
+    "es": false,
+    "en": true,
+    "no": false,
+    "sv": false,
+    "de": false,
+    "fi": false,
+    "da": false
+   },
+   "combina": [
+    "48-naan-bread",
+    "1-papadums"
+   ]
+  },
+  {
+   "id": "55-tomato-soup",
+   "num": 55,
+   "categoria": "sopas",
+   "nombre": "Tomato Soup",
+   "precio": 6.95,
+   "desc": {
+    "es": "Sopa ligera de tomate",
+    "en": "Light Tomato Soup",
+    "no": "Lett tomatsuppe",
+    "sv": "Lätt tomatsoppa",
+    "de": "Leichte Tomatensuppe",
+    "fi": "Kevyt tomaattikeitto",
+    "da": "Let tomatsuppe"
+   },
+   "alergenos": [],
+   "alergenos_por_idioma": {
+    "es": [],
+    "en": [
+     "gluten",
+     "leche",
+     "soja"
+    ],
+    "no": [],
+    "sv": [],
+    "de": [],
+    "fi": [],
+    "da": []
+   },
+   "vegetariano": false,
+   "vegetariano_por_idioma": {
+    "es": false,
+    "en": true,
+    "no": false,
+    "sv": false,
+    "de": false,
+    "fi": false,
+    "da": false
+   },
+   "combina": [
+    "48-naan-bread",
+    "1-papadums"
+   ]
+  },
+  {
+   "id": "56-indian-lentil-soup",
+   "num": 56,
+   "categoria": "sopas",
+   "nombre": "Indian Lentil Soup",
+   "precio": 6.95,
+   "desc": {
+    "es": "Sopa sustanciosa de lentejas con especias suaves",
+    "en": "Hearty Lentil Soup with Light Spices",
+    "no": "Fyldig linsesuppe med milde krydder",
+    "sv": "Matig linssoppa med milda kryddor",
+    "de": "Herzhafte Linsensuppe mit milden Gewürzen",
+    "fi": "Täyteläinen linssikeitto miedoilla mausteilla",
+    "da": "Fyldig linsesuppe med milde krydderier"
+   },
+   "alergenos": [],
+   "alergenos_por_idioma": {
+    "es": [],
+    "en": [
+     "gluten",
+     "leche",
+     "sesamo"
+    ],
+    "no": [],
+    "sv": [],
+    "de": [],
+    "fi": [],
+    "da": []
+   },
+   "vegetariano": false,
+   "vegetariano_por_idioma": {
+    "es": false,
+    "en": true,
+    "no": false,
+    "sv": false,
+    "de": false,
+    "fi": false,
+    "da": false
+   },
+   "combina": [
+    "48-naan-bread",
+    "1-papadums"
+   ]
+  },
+  {
+   "id": "57-chicken-biryani",
+   "num": 57,
+   "categoria": "biryani",
+   "nombre": "Chicken Biryani",
+   "precio": 14.95,
+   "desc": {
+    "es": "Arroz aromático con pollo, especias y azafrán",
+    "en": "Fragrant Rice with Chicken, Spices & Saffron",
+    "no": "Aromatisk ris med kylling, krydder og safran",
+    "sv": "Aromatiskt ris med kyckling, kryddor och saffran",
+    "de": "Aromatischer Reis mit Hähnchen, Gewürzen und Safran",
+    "fi": "Aromaattista riisiä, kanaa, mausteita ja sahramia",
+    "da": "Aromatiske ris med kylling, krydderier og safran"
+   },
+   "alergenos": [],
+   "vegetariano": false,
+   "combina": [
+    "1-papadums",
+    "34-butter-chicken"
+   ]
+  },
+  {
+   "id": "58-lamb-biryani",
+   "num": 58,
+   "categoria": "biryani",
+   "nombre": "Lamb Biryani",
+   "precio": 15.95,
+   "desc": {
+    "es": "Arroz aromático con cordero, especias y azafrán",
+    "en": "Fragrant Rice with Lamb, Spices & Saffron",
+    "no": "Aromatisk ris med lammekjøtt, krydder og safran",
+    "sv": "Aromatiskt ris med lammkött, kryddor och saffran",
+    "de": "Aromatischer Reis mit Lammfleisch, Gewürzen und Safran",
+    "fi": "Aromaattista riisiä, lampaanlihaa, mausteita ja sahramia",
+    "da": "Aromatiske ris med lammekød, krydderier og safran"
+   },
+   "alergenos": [],
+   "vegetariano": false,
+   "combina": [
+    "1-papadums",
+    "34-butter-chicken"
+   ]
+  },
+  {
+   "id": "59-king-prawn-biryani",
+   "num": 59,
+   "categoria": "biryani",
+   "nombre": "King Prawn Biryani",
+   "precio": 16.95,
+   "desc": {
+    "es": "Arroz aromático con langostinos tigre, especias y azafrán",
+    "en": "Fragrant Rice with King Prawns, Spices & Saffron",
+    "no": "Aromatisk ris med tigerreker, krydder og safran",
+    "sv": "Aromatiskt ris med tigerräkor, kryddor och saffran",
+    "de": "Duftreis mit Riesengarnelen, Gewürzen und Safran",
+    "fi": "Aromaattista riisiä, jättikatkarapuja, mausteita ja sahramia",
+    "da": "Aromatiske ris med kæmperejer, krydderier og safran"
+   },
+   "alergenos": [
+    "crustaceos"
+   ],
+   "alergenos_por_idioma": {
+    "es": [
+     "crustaceos"
+    ],
+    "en": [],
+    "no": [
+     "crustaceos"
+    ],
+    "sv": [
+     "crustaceos"
+    ],
+    "de": [
+     "crustaceos"
+    ],
+    "fi": [
+     "crustaceos"
+    ],
+    "da": [
+     "crustaceos"
+    ]
+   },
+   "vegetariano": false,
+   "combina": [
+    "1-papadums",
+    "34-butter-chicken"
+   ]
+  },
+  {
+   "id": "60-saffron-house-special-biryani",
+   "num": 60,
+   "categoria": "biryani",
+   "nombre": "Saffron House Special Biryani",
+   "precio": 17.95,
+   "desc": {
+    "es": "Arroz aromático con pollo, cordero, langostinos tigre, especias y azafrán",
+    "en": "Fragrant Rice with Chicken, Lamb, King Prawns, Spices & Saffron",
+    "no": "Aromatisk ris med kylling, lammekjøtt, tigerreker, krydder og safran",
+    "sv": "Aromatiskt ris med kyckling, lammkött, tigerräkor, kryddor och saffran",
+    "de": "Aromatischer Reis mit Hähnchen, Lamm, Riesengarnelen, Gewürzen und Safran",
+    "fi": "Aromaattista riisiä, kanaa, lampaanlihaa, jättikatkarapuja, mausteita ja sahramia",
+    "da": "Aromatiske ris med kylling, lam, kæmperejer, krydderier og safran"
+   },
+   "alergenos": [
+    "crustaceos"
+   ],
+   "alergenos_por_idioma": {
+    "es": [
+     "crustaceos"
+    ],
+    "en": [],
+    "no": [
+     "crustaceos"
+    ],
+    "sv": [
+     "crustaceos"
+    ],
+    "de": [
+     "crustaceos"
+    ],
+    "fi": [
+     "crustaceos"
+    ],
+    "da": [
+     "crustaceos"
+    ]
+   },
+   "vegetariano": false,
+   "combina": [
+    "1-papadums",
+    "34-butter-chicken"
+   ]
+  },
+  {
+   "id": "61-vegetable-paneer-biryani",
+   "num": 61,
+   "categoria": "biryani",
+   "nombre": "Vegetable Paneer Biryani",
+   "precio": 12.95,
+   "desc": {
+    "es": "Arroz aromático con verduras, paneer, especias y azafrán",
+    "en": "Fragrant Rice with Vegetables, Paneer, Spices & Saffron",
+    "no": "Aromatisk ris med grønnsaker, paneer, krydder og safran",
+    "sv": "Aromatiskt ris med grönsaker, paneer, kryddor och saffran",
+    "de": "Aromatischer Reis mit Gemüse, Paneer-Käse, Gewürzen und Safran",
+    "fi": "Aromaattista riisiä, kasviksia, paneer-juustoa, mausteita ja sahramia",
+    "da": "Aromatiske ris med grøntsager, paneerost, krydderier og safran"
+   },
+   "alergenos": [
+    "leche",
+    "sulfitos"
+   ],
+   "vegetariano": true,
+   "combina": [
+    "1-papadums",
+    "34-butter-chicken"
+   ]
+  },
+  {
+   "id": "62-basmati-white-rice",
+   "num": 62,
+   "categoria": "arroz",
+   "nombre": "Basmati White Rice",
+   "precio": 3.95,
+   "desc": {
+    "es": "Arroz blanco aromático",
+    "en": "Aromatic White Rice",
+    "no": "Aromatisk hvit ris",
+    "sv": "Aromatiskt vitt ris",
+    "de": "Aromatischer weißer Reis",
+    "fi": "Aromaattista valkoista riisiä",
+    "da": "Aromatiske hvide ris"
+   },
+   "alergenos": [],
+   "vegetariano": true,
+   "combina": [
+    "34-butter-chicken",
+    "44-tadka-dal"
+   ]
+  },
+  {
+   "id": "63-basmati-egg-pilau-rice",
+   "num": 63,
+   "categoria": "arroz",
+   "nombre": "Basmati Egg Pilau Rice",
+   "precio": 5.95,
+   "desc": {
+    "es": "Arroz aromático con huevo y especias",
+    "en": "Fragrant Rice with Eggs & Spices",
+    "no": "Aromatisk ris med egg og krydder",
+    "sv": "Aromatiskt ris med ägg och kryddor",
+    "de": "Aromatischer Reis mit Ei und Gewürzen",
+    "fi": "Aromaattista riisiä, kananmunaa ja mausteita",
+    "da": "Aromatiske ris med æg og krydderier"
+   },
+   "alergenos": [
+    "huevo"
+   ],
+   "vegetariano": false,
+   "combina": [
+    "34-butter-chicken",
+    "44-tadka-dal"
+   ]
+  },
+  {
+   "id": "64-basmati-vegetable-pilau-rice",
+   "num": 64,
+   "categoria": "arroz",
+   "nombre": "Basmati Vegetable Pilau Rice",
+   "precio": 4.95,
+   "desc": {
+    "es": "Arroz aromático con verduras y especias",
+    "en": "Fragrant Rice with Vegetables & Spices",
+    "no": "Aromatisk ris med grønnsaker og krydder",
+    "sv": "Aromatiskt ris med grönsaker och kryddor",
+    "de": "Aromatischer Reis mit Gemüse und Gewürzen",
+    "fi": "Aromaattista riisiä, kasviksia ja mausteita",
+    "da": "Aromatiske ris med grøntsager og krydderier"
+   },
+   "alergenos": [],
+   "vegetariano": true,
+   "combina": [
+    "34-butter-chicken",
+    "44-tadka-dal"
+   ]
+  },
+  {
+   "id": "65-basmati-jeera-rice",
+   "num": 65,
+   "categoria": "arroz",
+   "nombre": "Basmati Jeera Rice",
+   "precio": 4.95,
+   "desc": {
+    "es": "Arroz aromático con semillas de comino tostadas",
+    "en": "Fragrant Rice with Toasted Cumin Seeds",
+    "no": "Aromatisk ris med ristede spisskummenfrø",
+    "sv": "Aromatiskt ris med rostade spiskumminfrön",
+    "de": "Aromatischer Reis mit geröstetem Kreuzkümmel",
+    "fi": "Aromaattista riisiä ja paahdettuja juustokuminansiemeniä",
+    "da": "Aromatiske ris med ristede spidskommenfrø"
+   },
+   "alergenos": [],
+   "vegetariano": true,
+   "vegetariano_por_idioma": {
+    "es": true,
+    "en": false,
+    "no": true,
+    "sv": true,
+    "de": true,
+    "fi": true,
+    "da": true
+   },
+   "combina": [
+    "34-butter-chicken",
+    "44-tadka-dal"
+   ]
+  },
+  {
+   "id": "66-basmati-garlic-rice",
+   "num": 66,
+   "categoria": "arroz",
+   "nombre": "Basmati Garlic Rice",
+   "precio": 4.95,
+   "desc": {
+    "es": "Arroz aromático infusionado con ajo salteado",
+    "en": "Fragrant Rice Infused with Sautéed Garlic",
+    "no": "Aromatisk ris smaksatt med sautert hvitløk",
+    "sv": "Aromatiskt ris smaksatt med sauterad vitlök",
+    "de": "Aromatischer Reis mit sautiertem Knoblauch",
+    "fi": "Aromaattista riisiä ja kuullotettua valkosipulia",
+    "da": "Aromatiske ris med sauteret hvidløg"
+   },
+   "alergenos": [],
+   "vegetariano": true,
+   "vegetariano_por_idioma": {
+    "es": true,
+    "en": false,
+    "no": true,
+    "sv": true,
+    "de": true,
+    "fi": true,
+    "da": true
+   },
+   "combina": [
+    "34-butter-chicken",
+    "44-tadka-dal"
+   ]
+  },
+  {
+   "id": "67-basmati-onion-rice",
+   "num": 67,
+   "categoria": "arroz",
+   "nombre": "Basmati Onion Rice",
+   "precio": 4.95,
+   "desc": {
+    "es": "Arroz aromático infusionado con cebolla salteada",
+    "en": "Fragrant Rice Infused with Sautéed Onions",
+    "no": "Aromatisk ris smaksatt med sautert løk",
+    "sv": "Aromatiskt ris smaksatt med sauterad lök",
+    "de": "Aromatischer Reis mit sautierten Zwiebeln",
+    "fi": "Aromaattista riisiä ja kuullotettua sipulia",
+    "da": "Aromatiske ris med sauterede løg"
+   },
+   "alergenos": [],
+   "vegetariano": true,
+   "vegetariano_por_idioma": {
+    "es": true,
+    "en": false,
+    "no": true,
+    "sv": true,
+    "de": true,
+    "fi": true,
+    "da": true
+   },
+   "combina": [
+    "34-butter-chicken",
+    "44-tadka-dal"
+   ]
+  },
+  {
+   "id": "68-chicken-nuggets-fries",
+   "num": 68,
+   "categoria": "infantil",
+   "nombre": "Chicken Nuggets & Fries",
+   "precio": 6.95,
+   "desc": {
+    "es": "Nuggets de pollo crujientes servidos con patatas fritas doradas",
+    "en": "Crispy Chicken Nuggets Served with Golden Fries",
+    "no": "Sprø kyllingnuggets servert med gylne pommes frites",
+    "sv": "Krispiga kycklingnuggets serverade med gyllene pommes frites",
+    "de": "Knusprige Hähnchennuggets mit goldbraunen Pommes frites",
+    "fi": "Rapeat kananugetit ja kullanruskeat ranskalaiset",
+    "da": "Sprøde kyllingenuggets med gyldne pommes frites"
+   },
+   "alergenos": [
+    "gluten"
+   ],
+   "vegetariano": false
+  },
+  {
+   "id": "69-fish-fingers-fries",
+   "num": 69,
+   "categoria": "infantil",
+   "nombre": "Fish Fingers & Fries",
+   "precio": 6.95,
+   "desc": {
+    "es": "Palitos de pescado empanados y crujientes servidos con patatas fritas doradas",
+    "en": "Crispy Breaded Fish Fingers served with Golden Fries",
+    "no": "Sprø, panerte fiskepinner servert med gylne pommes frites",
+    "sv": "Krispiga panerade fiskpinnar serverade med gyllene pommes frites",
+    "de": "Knusprig panierte Fischstäbchen mit goldbraunen Pommes frites",
+    "fi": "Rapeaksi leivitetyt kalapuikot ja kullanruskeat ranskalaiset",
+    "da": "Sprøde, panerede fiskepinde med gyldne pommes frites"
+   },
+   "alergenos": [
+    "gluten",
+    "pescado"
+   ],
+   "vegetariano": false
+  },
+  {
+   "id": "70-butter-chicken-with-rice",
+   "num": 70,
+   "categoria": "infantil",
+   "nombre": "Butter Chicken with Rice",
+   "precio": 8.95,
+   "desc": {
+    "es": "Pollo en una cremosa salsa de curry con mantequilla, acompañado de arroz",
+    "en": "Chicken in Creamy Buttery Curry with Rice",
+    "no": "Kylling i kremet currysaus med smør, servert med ris",
+    "sv": "Kyckling i en krämig currysås med smör, serverad med ris",
+    "de": "Hähnchen in cremiger Currysauce mit Butter, serviert mit Reis",
+    "fi": "Kanaa kermaisessa voicurrykastikkeessa, tarjoillaan riisin kanssa",
+    "da": "Kylling i cremet karrysauce med smør, serveret med ris"
+   },
+   "alergenos": [
+    "leche"
+   ],
+   "vegetariano": false
+  },
+  {
+   "id": "71-chicken-tikka-masala-with-rice",
+   "num": 71,
+   "categoria": "infantil",
+   "nombre": "Chicken Tikka Masala with Rice",
+   "precio": 9.95,
+   "desc": {
+    "es": "Pollo a la parrilla en una cremosa salsa de tomate con especias",
+    "en": "Grilled Chicken in a Creamy Tomato Sauce with Spices",
+    "no": "Grillet kylling i kremet tomatsaus med krydder, servert med ris",
+    "sv": "Grillad kyckling i en krämig tomatsås med kryddor, serverad med ris",
+    "de": "Gegrilltes Hähnchen in cremiger Tomatensauce mit Gewürzen, serviert mit Reis",
+    "fi": "Grillattua kanaa kermaisessa, mausteisessa tomaattikastikkeessa ja riisiä",
+    "da": "Grillet kylling i cremet, krydret tomatsauce med ris"
+   },
+   "alergenos": [
+    "frutos_cascara",
+    "leche"
+   ],
+   "vegetariano": false
+  },
+  {
+   "id": "72-chicken-mango-with-rice",
+   "num": 72,
+   "categoria": "infantil",
+   "nombre": "Chicken Mango with Rice",
+   "precio": 8.95,
+   "desc": {
+    "es": "Pollo tierno en un curry suave y cremoso de mango, acompañado de arroz",
+    "en": "Tender Chicken in a Mild, Creamy Mango Curry with Rice",
+    "no": "Mør kylling i mild og kremet mangocurry, servert med ris",
+    "sv": "Mör kyckling i en mild och krämig mangocurry, serverad med ris",
+    "de": "Zartes Hähnchen in mildem, cremigem Mangocurry, serviert mit Reis",
+    "fi": "Mureaa kanaa miedossa, kermaisessa mangocurryssa ja riisiä",
+    "da": "Mør kylling i mild og cremet mangokarry, serveret med ris"
+   },
+   "alergenos": [],
+   "vegetariano": false
+  }
+ ],
+ "guia": {
+  "_ayuda": "Guía \"¿Qué te apetece?\". \"chef\" está vacío: el restaurante puede poner aquí sus recomendaciones (mismo formato que \"clasicos\"). \"salsa\" solo para platos de Crea tu curry.",
+  "primeraVez": [
+   {
+    "id": "1-papadums",
+    "por": {
+     "es": "Para picar al empezar: finas y crujientes, con encurtidos.",
+     "en": "To nibble first: thin and crispy, with pickles.",
+     "no": "Til å begynne med: tynne og sprø, med pickles.",
+     "sv": "Att börja med: tunna och krispiga, med pickles.",
+     "de": "Zum Start: dünn und knusprig, mit Pickles.",
+     "fi": "Alkuun: ohuita ja rapeita, pikkelsien kanssa.",
+     "da": "Til at starte med: tynde og sprøde, med pickles."
+    }
+   },
+   {
+    "id": "2-vegetable-samosas",
+    "por": {
+     "es": "El entrante más conocido: empanadillas crujientes de patata y guisantes.",
+     "en": "The best-known starter: crispy pastries with potato and peas.",
+     "no": "Den mest kjente forretten: sprø deigpakker med potet og erter.",
+     "sv": "Den mest kända förrätten: krispiga piroger med potatis och ärtor.",
+     "de": "Die bekannteste Vorspeise: knusprige Teigtaschen mit Kartoffeln und Erbsen.",
+     "fi": "Tunnetuin alkuruoka: rapeita taskuja, täytteenä perunaa ja herneitä.",
+     "da": "Den mest kendte forret: sprøde dejpakker med kartofler og ærter."
+    }
+   },
+   {
+    "id": "34-butter-chicken",
+    "por": {
+     "es": "El curry ideal para empezar: cremoso y suave.",
+     "en": "The perfect first curry: creamy and mild.",
+     "no": "Den perfekte første curryen: kremet og mild.",
+     "sv": "Den perfekta första curryn: krämig och mild.",
+     "de": "Das ideale erste Curry: cremig und mild.",
+     "fi": "Täydellinen ensimmäinen curry: kermainen ja mieto.",
+     "da": "Den perfekte første karry: cremet og mild."
+    }
+   },
+   {
+    "id": "27-chicken-tikka",
+    "salsa": "Tikka Masala",
+    "por": {
+     "es": "El gran clásico: pollo a la parrilla en salsa cremosa de tomate.",
+     "en": "The great classic: grilled chicken in a creamy tomato sauce.",
+     "no": "Den store klassikeren: grillet kylling i kremet tomatsaus.",
+     "sv": "Den stora klassikern: grillad kyckling i krämig tomatsås.",
+     "de": "Der große Klassiker: gegrilltes Hähnchen in cremiger Tomatensauce.",
+     "fi": "Suuri klassikko: grillattua kanaa kermaisessa tomaattikastikkeessa.",
+     "da": "Den store klassiker: grillet kylling i cremet tomatsauce."
+    }
+   },
+   {
+    "id": "50-garlic-naan",
+    "por": {
+     "es": "El pan para mojar en la salsa. Imprescindible.",
+     "en": "The bread for dipping in the sauce. A must.",
+     "no": "Brødet du dypper i sausen. Et must.",
+     "sv": "Brödet att doppa i såsen. Ett måste.",
+     "de": "Das Brot zum Eintunken in die Sauce. Ein Muss.",
+     "fi": "Leipä kastikkeeseen dipattavaksi. Pakollinen.",
+     "da": "Brødet til at dyppe i saucen. Et must."
+    }
+   },
+   {
+    "id": "62-basmati-white-rice",
+    "por": {
+     "es": "Arroz blanco para acompañar el curry.",
+     "en": "White rice to go with the curry.",
+     "no": "Hvit ris til curryen.",
+     "sv": "Vitt ris till curryn.",
+     "de": "Weißer Reis zum Curry.",
+     "fi": "Valkoista riisiä curryn kanssa.",
+     "da": "Hvide ris til karryen."
+    }
+   }
+  ],
+  "antojos": [
+   {
+    "id": "pollo",
+    "nombre": {
+     "es": "Pollo",
+     "en": "Chicken",
+     "no": "Kylling",
+     "sv": "Kyckling",
+     "de": "Hähnchen",
+     "fi": "Kana",
+     "da": "Kylling"
+    },
+    "platos": [
+     {
+      "id": "34-butter-chicken"
+     },
+     {
+      "id": "27-chicken-tikka",
+      "salsa": "Tikka Masala"
+     },
+     {
+      "id": "10-chicken-tikka-sizzler"
+     },
+     {
+      "id": "11-tandoori-chicken-sizzler"
+     },
+     {
+      "id": "57-chicken-biryani"
+     },
+     {
+      "id": "15-thai-chicken-cigars"
+     },
+     {
+      "id": "19-chicken-spring-rolls"
+     },
+     {
+      "id": "22-chicken-gyoza"
+     }
+    ]
+   },
+   {
+    "id": "cordero",
+    "nombre": {
+     "es": "Cordero",
+     "en": "Lamb",
+     "no": "Lam",
+     "sv": "Lamm",
+     "de": "Lamm",
+     "fi": "Lammas",
+     "da": "Lam"
+    },
+    "platos": [
+     {
+      "id": "28-lamb",
+      "salsa": "Rogan Josh"
+     },
+     {
+      "id": "9-lamb-tikka-sizzler"
+     },
+     {
+      "id": "8-lamb-seekh-kebab-sizzler"
+     },
+     {
+      "id": "58-lamb-biryani"
+     },
+     {
+      "id": "3-lamb-samosas"
+     },
+     {
+      "id": "52-keema-naan-stuffed"
+     }
+    ]
+   },
+   {
+    "id": "marisco",
+    "nombre": {
+     "es": "Langostinos y marisco",
+     "en": "Prawns & seafood",
+     "no": "Reker og sjømat",
+     "sv": "Räkor och skaldjur",
+     "de": "Garnelen & Meeresfrüchte",
+     "fi": "Katkaravut ja äyriäiset",
+     "da": "Rejer og skaldyr"
+    },
+    "platos": [
+     {
+      "id": "13-garlic-prawn"
+     },
+     {
+      "id": "6-king-prawn-butterfly"
+     },
+     {
+      "id": "7-prawn-puri"
+     },
+     {
+      "id": "16-thai-rice-paper-king-prawns"
+     },
+     {
+      "id": "17-thai-twister-king-prawns"
+     },
+     {
+      "id": "30-king-prawns",
+      "salsa": "Jalfrezi"
+     },
+     {
+      "id": "59-king-prawn-biryani"
+     },
+     {
+      "id": "23-squid-gyoza"
+     }
+    ]
+   },
+   {
+    "id": "vegetariano",
+    "nombre": {
+     "es": "Vegetariano",
+     "en": "Vegetarian",
+     "no": "Vegetar",
+     "sv": "Vegetariskt",
+     "de": "Vegetarisch",
+     "fi": "Kasvisruoka",
+     "da": "Vegetarisk"
+    },
+    "platos": [
+     {
+      "id": "37-palak-paneer"
+     },
+     {
+      "id": "35-shahi-paneer"
+     },
+     {
+      "id": "42-navratan-korma"
+     },
+     {
+      "id": "41-malai-kofta"
+     },
+     {
+      "id": "12-paneer-tikka-sizzler"
+     },
+     {
+      "id": "2-vegetable-samosas"
+     },
+     {
+      "id": "4-onion-bhaji"
+     },
+     {
+      "id": "61-vegetable-paneer-biryani"
+     },
+     {
+      "id": "44-tadka-dal"
+     }
+    ]
+   },
+   {
+    "id": "arroz",
+    "nombre": {
+     "es": "Arroz",
+     "en": "Rice",
+     "no": "Ris",
+     "sv": "Ris",
+     "de": "Reis",
+     "fi": "Riisi",
+     "da": "Ris"
+    },
+    "platos": [
+     {
+      "id": "57-chicken-biryani"
+     },
+     {
+      "id": "58-lamb-biryani"
+     },
+     {
+      "id": "59-king-prawn-biryani"
+     },
+     {
+      "id": "60-saffron-house-special-biryani"
+     },
+     {
+      "id": "61-vegetable-paneer-biryani"
+     },
+     {
+      "id": "65-basmati-jeera-rice"
+     },
+     {
+      "id": "66-basmati-garlic-rice"
+     },
+     {
+      "id": "64-basmati-vegetable-pilau-rice"
+     }
+    ]
+   },
+   {
+    "id": "pan",
+    "nombre": {
+     "es": "Pan",
+     "en": "Bread",
+     "no": "Brød",
+     "sv": "Bröd",
+     "de": "Brot",
+     "fi": "Leipä",
+     "da": "Brød"
+    },
+    "platos": [
+     {
+      "id": "50-garlic-naan"
+     },
+     {
+      "id": "49-butter-naan"
+     },
+     {
+      "id": "51-cheese-naan"
+     },
+     {
+      "id": "53-peshawari-naan"
+     },
+     {
+      "id": "52-keema-naan-stuffed"
+     },
+     {
+      "id": "48-naan-bread"
+     },
+     {
+      "id": "46-chapatti"
+     },
+     {
+      "id": "47-tandoori-roti"
+     }
+    ]
+   },
+   {
+    "id": "suave",
+    "nombre": {
+     "es": "Suave",
+     "en": "Mild",
+     "no": "Mild",
+     "sv": "Milt",
+     "de": "Mild",
+     "fi": "Mieto",
+     "da": "Mild"
+    },
+    "platos": [
+     {
+      "id": "34-butter-chicken"
+     },
+     {
+      "id": "35-shahi-paneer"
+     },
+     {
+      "id": "42-navratan-korma"
+     },
+     {
+      "id": "72-chicken-mango-with-rice"
+     },
+     {
+      "id": "27-chicken-tikka",
+      "salsa": "Tikka Masala"
+     },
+     {
+      "id": "41-malai-kofta"
+     }
+    ]
+   },
+   {
+    "id": "picante",
+    "nombre": {
+     "es": "Picante",
+     "en": "Spicy",
+     "no": "Sterk",
+     "sv": "Starkt",
+     "de": "Scharf",
+     "fi": "Tulinen",
+     "da": "Stærk"
+    },
+    "platos": [
+     {
+      "id": "26-chicken",
+      "salsa": "Madras"
+     },
+     {
+      "id": "28-lamb",
+      "salsa": "Madras"
+     },
+     {
+      "id": "27-chicken-tikka",
+      "salsa": "Chilli"
+     },
+     {
+      "id": "29-lamb-tikka",
+      "salsa": "Chilli"
+     },
+     {
+      "id": "31-paneer",
+      "salsa": "Madras"
+     }
+    ]
+   },
+   {
+    "id": "compartir",
+    "nombre": {
+     "es": "Para compartir",
+     "en": "To share",
+     "no": "Til deling",
+     "sv": "Att dela",
+     "de": "Zum Teilen",
+     "fi": "Jaettavaksi",
+     "da": "Til deling"
+    },
+    "platos": [
+     {
+      "id": "14-saffron-house-special-mix-grill-sizzler"
+     },
+     {
+      "id": "1-papadums"
+     },
+     {
+      "id": "60-saffron-house-special-biryani"
+     },
+     {
+      "id": "2-vegetable-samosas"
+     },
+     {
+      "id": "4-onion-bhaji"
+     },
+     {
+      "id": "15-thai-chicken-cigars"
+     }
+    ]
+   },
+   {
+    "id": "ninos",
+    "nombre": {
+     "es": "Para niños",
+     "en": "For kids",
+     "no": "For barn",
+     "sv": "För barn",
+     "de": "Für Kinder",
+     "fi": "Lapsille",
+     "da": "Til børn"
+    },
+    "platos": [
+     {
+      "id": "68-chicken-nuggets-fries"
+     },
+     {
+      "id": "69-fish-fingers-fries"
+     },
+     {
+      "id": "70-butter-chicken-with-rice"
+     },
+     {
+      "id": "71-chicken-tikka-masala-with-rice"
+     },
+     {
+      "id": "72-chicken-mango-with-rice"
+     },
+     {
+      "id": "25-french-fries"
+     }
+    ]
+   }
+  ],
+  "clasicos": [
+   {
+    "id": "34-butter-chicken"
+   },
+   {
+    "id": "27-chicken-tikka",
+    "salsa": "Tikka Masala"
+   },
+   {
+    "id": "2-vegetable-samosas"
+   },
+   {
+    "id": "4-onion-bhaji"
+   },
+   {
+    "id": "50-garlic-naan"
+   },
+   {
+    "id": "57-chicken-biryani"
+   },
+   {
+    "id": "28-lamb",
+    "salsa": "Rogan Josh"
+   },
+   {
+    "id": "37-palak-paneer"
+   },
+   {
+    "id": "44-tadka-dal"
+   }
+  ],
+  "chef": []
+ }
+}
