@@ -1,5 +1,5 @@
 {
- "_ayuda": "Para cambiar la carta edita solo este archivo. Precios con punto (13.95). Alérgenos posibles: gluten, crustaceos, huevo, pescado, cacahuetes, soja, leche, frutos_cascara, apio, mostaza, sesamo, sulfitos, altramuces, moluscos.",
+ "_ayuda": "Para cambiar la carta edita solo este archivo. Precios con punto (13.95). Alérgenos posibles: gluten, crustaceos, huevo, pescado, cacahuetes, soja, leche, frutos_cascara, apio, mostaza, sesamo, sulfitos, altramuces, moluscos. \"descLarga\" (opcional): explicación ampliada que sale en la ficha en el bloque \"Sobre este plato\"; \"desc\" es el texto de la carta impresa.",
  "idiomas": [
   "es",
   "en",
@@ -329,7 +329,16 @@
     "50-garlic-naan"
    ],
    "foto": "fotos/1-papadums.jpg",
-   "orientativa": true
+   "orientativa": true,
+   "descLarga": {
+    "es": "Los papadums son finas obleas crujientes, normalmente hechas con harina de lentejas especiada, que se fríen o se tuestan hasta quedar ligeras y muy crujientes. En la India se sirven al principio de la comida para picar mientras llegan los platos: se parten con la mano y se mojan en los encurtidos y salsas de la bandeja. Ideales para compartir en la mesa.",
+    "en": "Papadums are thin, crispy wafers, usually made from spiced lentil flour and fried or toasted until light and crunchy. In India they are served at the start of the meal to nibble on while the dishes arrive: break them with your hands and dip them in the pickles and sauces from the tray. Perfect for sharing at the table.",
+    "no": "Papadums er tynne, sprø flak, vanligvis laget av krydret linsemel og fritert eller ristet til de blir lette og sprø. I India serveres de i starten av måltidet som noe å knaske på mens rettene kommer: bryt dem med hendene og dypp dem i pickles og sausene på brettet. Perfekt til deling ved bordet.",
+    "sv": "Papadums är tunna, krispiga flarn, oftast gjorda på kryddat linsmjöl och friterade eller rostade tills de blir lätta och krispiga. I Indien serveras de i början av måltiden att knapra på medan rätterna kommer: bryt dem med händerna och doppa dem i pickles och såser från brickan. Perfekt att dela vid bordet.",
+    "de": "Papadums sind dünne, knusprige Fladen, meist aus gewürztem Linsenmehl, die frittiert oder geröstet werden, bis sie leicht und knusprig sind. In Indien isst man sie zu Beginn des Essens zum Knabbern, während die Gerichte kommen: Man bricht sie mit der Hand und tunkt sie in die Pickles und Saucen der Platte. Ideal zum Teilen am Tisch.",
+    "fi": "Papadumit ovat ohuita, rapeita leipäsiä, jotka tehdään yleensä maustetusta linssijauhosta ja uppopaistetaan tai paahdetaan kevyiksi ja rapeiksi. Intiassa niitä tarjoillaan aterian alussa naposteltavaksi annoksia odotellessa: ne murretaan käsin ja dipataan tarjottimen pikkelsseihin ja kastikkeisiin. Sopivat hyvin jaettavaksi koko pöydälle.",
+    "da": "Papadums er tynde, sprøde flager, oftest lavet af krydret linsemel og friturestegt eller ristet, til de er lette og sprøde. I Indien serveres de i starten af måltidet som noget at knase på, mens retterne kommer: Bræk dem med hænderne, og dyp dem i pickles og saucerne fra bakken. Perfekte til at dele ved bordet."
+   }
   },
   {
    "id": "2-vegetable-samosas",
